@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dessert Clicker</string>
+    <string name="share">Bagikan</string>
+    <string name="total_revenue">Total Pendapatan</string>
+    <string name="dessert_sold">Makanan Penutup Terjual</string>
+    <string name="share_text">Saya telah menjual %1$d makanan penutup seharga $%2$d! Bisakah Anda mengalahkan skor saya?</string>
+    <string name="sharing_not_available">Berbagi tidak tersedia</string>
+</resources>
